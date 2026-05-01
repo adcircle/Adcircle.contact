@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - AdCircle</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#fff;color:#111}
+
+/* HEADER */
+header{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:20px 40px;background:#fff;
+  box-shadow:0 2px 10px rgba(0,0,0,0.05)
+}
+
+.logo img{height:40px;cursor:pointer}
+
+nav{display:flex;gap:25px}
+nav a{
+  text-decoration:none;color:#111;font-weight:700;position:relative;
+}
+nav a::after{
+  content:'';position:absolute;bottom:-5px;left:0;width:0;height:2px;background:red;transition:0.3s
+}
+nav a:hover::after{width:100%}
+nav a:hover{color:red}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:80px 20px;
+}
+.hero h1{
+  font-size:48px;
+  font-weight:800;
+  animation:glow 2s infinite alternate;
+}
+.hero span:first-child{color:red}
+.hero span:last-child{color:black}
+
+@keyframes glow{
+  0%{letter-spacing:2px}
+  100%{letter-spacing:6px;color:red}
+}
+
+/* TEXT */
+.text{
+  max-width:800px;
+  margin:auto;
+  padding:20px;
+  text-align:center;
+  line-height:1.7;
+  animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* CONTACT BOX */
+.contact-box{
+  margin:40px auto;
+  text-align:center;
+}
+
+.contact-box p{
+  font-size:20px;
+  font-weight:600;
+  margin:10px 0;
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.08);color:red}
+  100%{transform:scale(1)}
+}
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:15px 40px;
+  background:red;
+  color:#fff;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:700;
+  animation:btnPulse 2s infinite;
+}
+
+@keyframes btnPulse{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.1)}
+  100%{transform:scale(1)}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo" onclick="location.href='https://adcircle.github.io/Adcircle/#'">
+<img src="logo.png">
+</div>
+
+<nav>
+<a href="https://adcircle.github.io/Adcircle/#">Home</a>
+<a href="https://adcircle.github.io/Adcircle.services/#">Services</a>
+<a href="https://adcircle.github.io/Adcircle.about/#">About</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1><span>Ad</span><span>Circle</span></h1>
+</section>
+
+<div class="text">
+<p>
+Want to grow your business online and reach more customers? You're in the right place. 
+At AdCircle, we help you scale with powerful marketing strategies that actually work.
+</p>
+
+<p>
+Whether you need ads, leads, or a complete growth system — we’re here to help you move forward faster.
+</p>
+</div>
+
+<div class="contact-box">
+<p>📞 +91 9517000518</p>
+<p>📧 adcircle.in@gmail.com</p>
+
+<a href="https://wa.me/919517000518" class="btn">Start Now</a>
+</div>
+
+</body>
+</html>
